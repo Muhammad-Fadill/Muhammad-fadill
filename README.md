@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:61AFEF,50:C678DD,100:E06C75&height=180&section=header&text=Starfront&fontSize=55&fontColor=ffffff" width="100%" alt="Starfront" />
 
 ## 💫 About Me:
-i'm Muhammad Fadil<br>
+i'm Starfront<br>
 learning things that I find interesting
 
 ## 💻 Tech Stack:
@@ -79,10 +79,25 @@ learning things that I find interesting
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="45" height="45" alt="html5" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pycharm/pycharm-original.svg" width="45" height="45" alt="pycharm" />&nbsp;
 
-## 🐍 Contribution Snake:
+## 🌈 3D Contributions:
+<img src="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/3d.svg" width="100%" alt="3D contribution graph" />
+
+## 👻 Pac-Man:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man" />
+</picture>
+
+## 🚀 Galaga:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/galaga-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/galaga-contribution-graph.svg" width="100%" alt="Galaga" />
+</picture>
+
+## 🐍 Snake:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/snake.svg" width="100%" alt="Snake eating contributions" />
+  <img src="https://raw.githubusercontent.com/Muhammad-Fadill/Muhammad-Fadill/output/snake.svg" width="100%" alt="Snake" />
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:61AFEF,50:C678DD,100:E06C75&height=110&section=footer" width="100%" alt="" />
