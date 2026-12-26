@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:61AFEF,50:C678DD,100:E06C75&height=180&section=header&text=Starfront&fontSize=55&fontColor=ffffff" width="100%" alt="Starfront" />
 
 ## 💫 About Me:
-i'm Starfront<br>
+i'm Muhammad Fadil<br>
 learning things that I find interesting
 
 ## 💻 Tech Stack:
